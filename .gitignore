@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+data/*.pkl
+reports/decisions_*.csv
+.DS_Store
